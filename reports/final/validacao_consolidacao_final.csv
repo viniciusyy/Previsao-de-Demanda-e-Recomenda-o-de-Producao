@@ -1,12 +1,12 @@
 ﻿teste,resultado,detalhes
 Validações anteriores preservadas,OK,"Falhas encontradas: {'previsão operacional': 0, 'distribuição por produto': 0, 'recomendação por Simplex': 0}"
 Modelo operacional igual ao líder revalidado,OK,Ranking: suavizacao_exponencial_simples; operacional: suavizacao_exponencial_simples
-Snapshot e data de corte consistentes,OK,Registros: [3476]; datas: [Timestamp('2026-10-25 00:00:00')]
+Snapshot e data de corte consistentes,OK,Registros: [3634]; datas: [Timestamp('2026-11-01 00:00:00')]
 Cobertura operacional completa,OK,Categorias: 18; combinações produto + feira: 162
 Plano contém somente produção permitida e positiva,OK,Linhas acionáveis: 157
 Plano operacional sem duplicidades,OK,Duplicidades encontradas: 0
-Totais do plano reconciliados,OK,Recomendações: 4441; plano: 4441; resumo: 4441
-Resumos por dia e feira reconciliados,OK,Dias: 4441; feiras: 4441; final: 4441
+Totais do plano reconciliados,OK,Recomendações: 4440; plano: 4440; resumo: 4440
+Resumos por dia e feira reconciliados,OK,Dias: 4440; feiras: 4440; final: 4440
 Indicadores finais válidos,OK,Métricas e totais devem ser finitos e não negativos.
 Contexto futuro documentado,OK,Contexto requerido: não; linhas: 0
 Premissas e limitações documentadas,OK,"Itens registrados: ['Capacidade provisória', 'Contexto futuro', 'Critério de seleção do modelo', 'Demanda possivelmente censurada', 'Validade do snapshot']"
