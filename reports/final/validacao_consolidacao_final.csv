@@ -1,13 +1,13 @@
 ﻿teste,resultado,detalhes
 Validações anteriores preservadas,OK,"Falhas encontradas: {'previsão operacional': 0, 'distribuição por produto': 0, 'recomendação por Simplex': 0}"
-Modelo operacional igual ao líder revalidado,OK,Ranking: mlp_global; operacional: mlp_global
-Snapshot e data de corte consistentes,OK,Registros: [3160]; datas: [Timestamp('2026-10-11 00:00:00')]
+Modelo operacional igual ao líder revalidado,OK,Ranking: media_movel_4; operacional: media_movel_4
+Snapshot e data de corte consistentes,OK,Registros: [3318]; datas: [Timestamp('2026-10-18 00:00:00')]
 Cobertura operacional completa,OK,Categorias: 18; combinações produto + feira: 162
 Plano contém somente produção permitida e positiva,OK,Linhas acionáveis: 157
 Plano operacional sem duplicidades,OK,Duplicidades encontradas: 0
-Totais do plano reconciliados,OK,Recomendações: 4828; plano: 4828; resumo: 4828
-Resumos por dia e feira reconciliados,OK,Dias: 4828; feiras: 4828; final: 4828
+Totais do plano reconciliados,OK,Recomendações: 4600; plano: 4600; resumo: 4600
+Resumos por dia e feira reconciliados,OK,Dias: 4600; feiras: 4600; final: 4600
 Indicadores finais válidos,OK,Métricas e totais devem ser finitos e não negativos.
-Contexto futuro documentado,OK,Contexto requerido: sim; linhas: 6
-Premissas e limitações documentadas,OK,"Itens registrados: ['Capacidade provisória', 'Contexto futuro', 'Critério de seleção do modelo', 'Demanda possivelmente censurada', 'Revisar previsão: DOM_C | Comum', 'Revisar previsão: DOM_C | Doce', 'Revisar previsão: DOM_E | Comum', 'Revisar previsão: QUA | Comum', 'Revisar previsão: QUA | Especial', 'Revisar previsão: QUI | Comum', 'Revisar previsão: SAB_C | Comum', 'Revisar previsão: SAB_C | Doce', 'Revisar previsão: SAB_E | Comum', 'Revisar previsão: SAB_E | Doce', 'Validade do snapshot']"
+Contexto futuro documentado,OK,Contexto requerido: não; linhas: 0
+Premissas e limitações documentadas,OK,"Itens registrados: ['Capacidade provisória', 'Contexto futuro', 'Critério de seleção do modelo', 'Demanda possivelmente censurada', 'Validade do snapshot']"
 Redução final explicada pela capacidade,OK,Redução reconciliada: 0
