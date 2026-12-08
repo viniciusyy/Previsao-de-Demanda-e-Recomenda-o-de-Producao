@@ -8,7 +8,10 @@ Trabalho de Conclusão de Curso - Ciência da Computação.
 
 import warnings
 
-from analysis.plots import generate_production_recommendation_plots
+from analysis.plots import (
+    generate_production_recommendation_plots,
+    plot_product_forecast_heatmap,
+)
 from database.connection import test_connection
 from database.repository import (
     load_historical_data,
@@ -449,7 +452,8 @@ def main() -> None:
         print()
         print("Gerando gráficos...")
 
-        figure_files = generate_production_recommendation_plots(analyses)
+        figure_files = [plot_product_forecast_heatmap(phase12_analyses)]
+        figure_files.extend(generate_production_recommendation_plots(analyses))
 
         print(f"{len(figure_files)} gráfico(s) gerado(s).")
 
